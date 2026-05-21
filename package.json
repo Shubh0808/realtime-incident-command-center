@@ -1,0 +1,17 @@
+{
+  "name": "realtime-incident-command-center",
+  "version": "1.0.0",
+  "description": "Full-stack incident command center with event sourcing, SLO burn-rate logic, SSE live updates, and automation-ready APIs.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js",
+    "lint": "node --check src/server.js && node --check src/domain/event-store.js && node --check src/domain/incident-service.js && node --check src/domain/slo.js"
+  },
+  "keywords": ["fullstack", "sre", "incident-response", "event-sourcing"],
+  "author": "Shubh0808",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

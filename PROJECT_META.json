@@ -1,0 +1,13 @@
+{
+  "name": "realtime-incident-command-center",
+  "description": "Full-stack incident command center with event sourcing, SLO burn-rate logic, SSE live updates, and automation-ready APIs.",
+  "topics": [
+    "fullstack",
+    "incident-management",
+    "sre",
+    "sse",
+    "nodejs",
+    "event-sourcing",
+    "testing"
+  ]
+}
